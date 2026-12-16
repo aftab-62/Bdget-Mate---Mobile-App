@@ -1,1 +1,1 @@
-# Bdget-Mate---Mobile-App
+# BudgetMate-mobileapp
